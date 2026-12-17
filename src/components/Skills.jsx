@@ -15,7 +15,15 @@ import {
   SiExpress,
   SiJavascript,
   SiBootstrap,
-   //  VS CODE ICON
+  SiHtml5,
+  SiCss,
+  SiTypescript,
+  SiNextdotjs,
+  SiJquery,
+  SiReactrouter,
+  SiSanity,
+  SiRedux,
+  SiReact,
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
 import { MdBugReport, MdChecklist } from "react-icons/md";
@@ -25,10 +33,23 @@ const skillData = [
   {
     category: "Frontend",
     skills: [
-      { name: "React", level: 85, icon: <FaReact />, color: "#38bdf8" },
-      { name: "Tailwind CSS", level: 30, icon: <SiTailwindcss />, color: "#06b6d4" },
-      { name: "Bootstrap", level: 75, icon: <SiBootstrap />, color: "#a855f7" },
-      { name: "JavaScript", level: 70, icon: <SiJavascript />, color: "#facc15" },
+      { name: "HTML5", level: 90, icon: <SiHtml5 />, color: "#E34F26" },
+      { name: "CSS3", level: 85, icon: <SiCss />, color: "#1572B6" },
+      { name: "JavaScript", level: 75, icon: <SiJavascript />, color: "#F7DF1E" },
+      { name: "TypeScript", level: 70, icon: <SiTypescript />, color: "#3178C6" },
+      { name: "React.js", level: 85, icon: <FaReact />, color: "#61DAFB" },
+      { name: "Next.js", level: 80, icon: <SiNextdotjs />, color: "#FFFFFF" },
+      { name: "Tailwind CSS", level: 85, icon: <SiTailwindcss />, color: "#06B6D4" },
+      { name: "Bootstrap", level: 75, icon: <SiBootstrap />, color: "#7952B3" },
+      { name: "jQuery", level: 65, icon: <SiJquery />, color: "#0769AD" },
+      { name: "React Router", level: 75, icon: <SiReactrouter />, color: "#CA4245" },
+    ],
+  },
+  {
+    category: "CMS & State Management",
+    skills: [
+      { name: "Sanity CMS", level: 80, icon: <SiSanity />, color: "#F03E2F" },
+      { name: "Redux", level: 75, icon: <SiRedux />, color: "#764ABC" },
     ],
   },
   {
@@ -59,7 +80,7 @@ const skillData = [
     skills: [
       { name: "Git", level: 75, icon: <SiGit />, color: "#F97316" },
       { name: "GitHub", level: 75, icon: <SiGithub />, color: "#E2E8F0" },
-      { name: "VS Code", level: 85, icon: <VscVscode />, color: "#007ACC" }, // ✅ ADDED
+      { name: "VS Code", level: 85, icon: <VscVscode />, color: "#007ACC" }, 
     ],
   },
 ];
