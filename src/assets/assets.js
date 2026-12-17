@@ -5,6 +5,11 @@ import newsApp from "./News.png"
 import portfolio from "./portfolio.png"
 import eyeHospital from "./Hospital.png"
 import pos from "./pos.png"
+import pharmalist from "./pharmacist.png"
+import misionLior from "./misionLior.png"
+import miniCraft from "./minicraft.png"
+
+
 const assets = {
   vsitrPaper,
   vsitrPaper1,
@@ -13,6 +18,9 @@ const assets = {
   portfolio,
   eyeHospital,
   pos,
+  pharmalist,
+  misionLior,
+  miniCraft
 }
 
 export default assets

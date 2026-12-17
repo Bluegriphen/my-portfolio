@@ -79,6 +79,78 @@ const projects = [
     "Booking & Appointment System",
   ],
 },
+
+{
+  id: "the-pharmacist",
+  title: "The Pharmacist - Healthcare and Pharmacy Website",
+  desc: "The Pharmacist is a modern healthcare and online pharmacy platform built with Next.js 16, React 19, TypeScript, and Sanity CMS. It provides product browsing, health condition and treatment information, patient reviews, contact form functionality, and a dedicated Sanity Studio for content management. The platform also includes SEO optimization, dynamic metadata, sitemap generation, robots.txt, and responsive UI.",
+  tech: ["Next.js 16", "React 19", "TypeScript", "Sanity CMS", "CSS Modules", "SEO"],
+  live: "https://the-pharmacist.vercel.app/",
+  github: "https://github.com/Priyankasapp/the-pharmacist",
+  image: assets.pharmalist,
+  features: [
+    "Online Pharmacy & Product Browsing",
+    "Dynamic Product and Category Management",
+    "Health Conditions & Treatment Pages",
+    "Sanity CMS Integration",
+    "Patient Reviews & Contact Form",
+    "SEO Optimization & Dynamic Metadata",
+    "Sitemap, Robots.txt & LLMs.txt",
+    "Responsive UI Design",
+  ],
+},
+
+{
+  id: "maison-lior",
+  title: "Maison Lior - Luxury Wedding Planner Website",
+  desc: "Maison Lior is a luxury wedding planning and design website built with React, TypeScript, and Vite. It showcases wedding planning services, packages, past weddings, and an editorial journal while providing an enquiry form for prospective clients. The website features elegant typography, warm neutral colours, responsive layouts, and subtle animations.",
+  tech: ["React", "TypeScript", "Vite", "React Router", "Tailwind CSS", "Framer Motion"],
+  live: "https://wedding-planner-web-app-virid.vercel.app/",
+  github: "https://github.com/Priyankasapp/wedding-planner-webApp",
+  image: assets.misionLior,
+  features: [
+    "Home, About, Services, Portfolio & Journal Pages",
+    "Responsive Navigation & Mobile Menu",
+    "Wedding Services & Package Showcase",
+    "Filterable Wedding Portfolio",
+    "Project & Journal Detail Pages",
+    "Enquiry Form with Field Validation",
+    "Expandable FAQs & Location Map",
+    "Framer Motion Animations & Image Transitions",
+    "SEO Optimization, Sitemap & Robots.txt",
+  ],
+},
+
+{
+  id: "mini-craft",
+  title: "Mini Craft - Interactive 3D Web Application",
+  desc: "Mini Craft is an interactive web application built with React 19, Vite, and Three.js. It uses React Three Fiber and related 3D libraries to create immersive 3D experiences, with Zustand for state management and React Router for navigation.",
+  tech: [
+    "React 19",
+    "JavaScript",
+    "Vite",
+    "React Router",
+    "Three.js",
+    "React Three Fiber",
+    "React Three Drei",
+    "React Three Cannon",
+    "Zustand"
+  ],
+  live: "https://mini-craft-phi.vercel.app/",
+  github: "https://github.com/Priyankasapp/mini-craft",
+  image: assets.miniCraft,
+  features: [
+    "Interactive 3D Experiences",
+    "3D Rendering with Three.js",
+    "Physics-Based Interactions",
+    "React Three Fiber Integration",
+    "State Management with Zustand",
+    "Client-Side Routing",
+    "Responsive User Interface"
+  ],
+},
+
+
 ];
 
 const Projects = () => {
