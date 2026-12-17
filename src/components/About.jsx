@@ -22,7 +22,7 @@ const About = () => {
 
         {[
           { value: "5+", label: "Projects & Tasks" },
-          { value: "Intern", label: "Experience at Orionik" },
+          { value: "Intern", label: "Experience at ADDV HealthTech Solutions" },
           { value: "MERN", label: "Stack Developer" },
         ].map((item, i) => (
           <div
